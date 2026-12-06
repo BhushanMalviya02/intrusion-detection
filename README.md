@@ -6,7 +6,8 @@ Intrusion Guard is a lightweight, modular desktop surveillance application (Tkin
 
 ## Screenshots
 
-> TODO: add screenshots after the first run (place images in `docs/images/` and reference them here).
+> ![Annotated Alert Snapshot](docs/images/your_image_name.png)
+![Intruder Crop](docs/images/your_second_image.png)
 
 ---
 
